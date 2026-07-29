@@ -42,17 +42,22 @@ export default function CodeSection() {
               return (
                 <div 
                   key={feature.title}
-                  className="absolute -ml-[80px] -mt-[60px] w-[160px] h-[120px] border border-white/10 rounded-2xl overflow-hidden bg-black/90 backdrop-blur-xl shadow-2xl p-4 flex flex-col justify-center"
+                  className="absolute -ml-[90px] -mt-[70px] w-[180px] h-[130px] border border-white/5 rounded-2xl overflow-hidden bg-[#0c0c0c] shadow-[0_10px_40px_rgba(0,0,0,0.8)] p-5 flex flex-col justify-center"
                   style={{ 
                     animation: `orbit-card 25s linear infinite`,
                     animationDelay: `-${i * (25 / 6)}s`
                   }}
                 >
-                  {/* Subtle top glare */}
-                  <div className="absolute top-0 left-1/4 right-1/4 h-[1px] bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
+                  {/* Rough Stone/Paper Noise Texture */}
+                  <div 
+                    className="absolute inset-0 pointer-events-none opacity-[0.15]" 
+                    style={{ 
+                      backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E")` 
+                    }}
+                  ></div>
                   
-                  <h3 className="text-[1.1rem] font-semibold text-white mb-1 tracking-tight drop-shadow-md">{feature.title}</h3>
-                  <p className="text-[10px] text-[#a1a1aa] leading-snug font-medium line-clamp-3">
+                  <h3 className="text-[1.3rem] font-serif font-bold text-[#f3f3f3] mb-2 tracking-tight drop-shadow-md relative z-10 leading-none">{feature.title}</h3>
+                  <p className="text-[10px] text-[#888] leading-relaxed font-medium relative z-10 pr-2">
                     {feature.description}
                   </p>
                 </div>

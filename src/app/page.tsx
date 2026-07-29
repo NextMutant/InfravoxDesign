@@ -1,10 +1,14 @@
 "use client"
-import { useEffect, useRef } from "react"
+import Image from "next/image"
+import { useEffect, useRef, useState } from "react"
 import { ArrowUpRight, Copy, Triangle, ChevronDown, Cloud, Hexagon, LifeBuoy, Blocks, Sparkles, TrendingUp, Zap } from "lucide-react"
 import anime from "animejs"
 import BackgroundAnimation from "@/components/BackgroundAnimation"
 import CodeSection from "@/components/CodeSection"
+import { HexagonLogo } from "@/components/HexagonLogo"
+import SpecialistsSection from "@/components/SpecialistsSection"
 import ObservabilitySection from "@/components/ObservabilitySection"
+import IntegrationSection from "@/components/IntegrationSection"
 
 export default function Home() {
   const containerRef = useRef<HTMLDivElement>(null)
@@ -42,7 +46,7 @@ export default function Home() {
       {/* Fixed Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 animate-item max-w-[1440px] mx-auto w-full flex items-center justify-between px-8 lg:px-4 py-5 bg-black/30 backdrop-blur-md">
         <div className="flex items-center gap-10">
-          <Triangle className="w-5 h-5 text-white fill-white" />
+          <HexagonLogo className="w-7 h-7 text-white" />
           <div className="hidden md:flex items-center gap-7 text-[14px] text-[#a1a1aa] font-medium">
             <button className="flex items-center gap-1.5 hover:text-white transition-colors">Products <ChevronDown className="w-3.5 h-3.5" /></button>
             <button className="flex items-center gap-1.5 hover:text-white transition-colors">Platform <ChevronDown className="w-3.5 h-3.5" /></button>
@@ -127,6 +131,12 @@ export default function Home() {
 
       {/* Observability Section */}
       <ObservabilitySection />
+
+      {/* Specialists Section */}
+      <SpecialistsSection />
+
+      {/* Integration Section */}
+      <IntegrationSection />
     </div>
   )
 }
