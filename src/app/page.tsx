@@ -9,6 +9,8 @@ import { HexagonLogo } from "@/components/HexagonLogo"
 import SpecialistsSection from "@/components/SpecialistsSection"
 import ObservabilitySection from "@/components/ObservabilitySection"
 import IntegrationSection from "@/components/IntegrationSection"
+import ShiftSection from "@/components/ShiftSection"
+import SecuritySection from "@/components/SecuritySection"
 
 export default function Home() {
   const containerRef = useRef<HTMLDivElement>(null)
@@ -134,9 +136,10 @@ export default function Home() {
 
       {/* Specialists Section */}
       <SpecialistsSection />
-
-      {/* Integration Section */}
       <IntegrationSection />
+      <ShiftSection />
+      <SecuritySection />
+
     </div>
   )
 }
