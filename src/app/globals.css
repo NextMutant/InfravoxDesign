@@ -128,3 +128,16 @@
     @apply font-sans;
   }
 }
+
+@keyframes dash-out {
+  to { stroke-dashoffset: -16; }
+}
+@keyframes dash-in {
+  to { stroke-dashoffset: 16; }
+}
+.animate-dash-out {
+  animation: dash-out 1s linear infinite;
+}
+.animate-dash-in {
+  animation: dash-in 1.5s linear infinite;
+}

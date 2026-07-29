@@ -4,11 +4,11 @@ import { Check } from "lucide-react"
 export default function CodeSection() {
   const features = [
     { title: "Collect", description: "Logs, metrics, traces and configs from every provider" },
-    { title: "Understand", description: "Contextualize raw telemetry data into unified dependency graphs" },
-    { title: "Detect", description: "Identify hidden anomalies and surface critical incidents in real-time" },
-    { title: "Reason", description: "Perform autonomous root-cause analysis using advanced AI models" },
-    { title: "Act", description: "Execute automated remediation playbooks to instantly resolve issues" },
-    { title: "Learn", description: "Continuously adapt thresholds and prevent future regressions" }
+    { title: "Understand", description: "Builds a living model of your entire stack" },
+    { title: "Detect", description: "Anomalies caught before they become incidents" },
+    { title: "Reason", description: "Root cause correlated across deploys, logs and metrics" },
+    { title: "Act", description: "Remediation executed inside guardrails you define" },
+    { title: "Learn", description: "Every incident makes the whole system smarter" }
   ]
 
   return (

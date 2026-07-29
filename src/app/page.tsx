@@ -4,6 +4,7 @@ import { ArrowUpRight, Copy, Triangle, ChevronDown, Cloud, Hexagon, LifeBuoy, Bl
 import anime from "animejs"
 import BackgroundAnimation from "@/components/BackgroundAnimation"
 import CodeSection from "@/components/CodeSection"
+import ObservabilitySection from "@/components/ObservabilitySection"
 
 export default function Home() {
   const containerRef = useRef<HTMLDivElement>(null)
@@ -123,6 +124,9 @@ export default function Home() {
 
       {/* Code Section */}
       <CodeSection />
+
+      {/* Observability Section */}
+      <ObservabilitySection />
     </div>
   )
 }
